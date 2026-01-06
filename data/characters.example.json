@@ -1,0 +1,14 @@
+{
+  "characters": [
+    {
+      "region": "eu",
+      "realmSlug": "soulseeker",
+      "characterName": "Char1"
+    },
+    {
+      "region": "eu",
+      "realmSlug": "soulseeker",
+      "characterName": "Char2"
+    }
+  ]
+}

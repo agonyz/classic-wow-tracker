@@ -1,0 +1,8 @@
+services:
+  deathtracker:
+    image: ghcr.io/agonyz/classic-wow-tracker:latest
+    env_file:
+      - .env
+    volumes:
+      - ./data:/data
+    restart: unless-stopped

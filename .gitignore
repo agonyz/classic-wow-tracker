@@ -1,0 +1,8 @@
+data/*
+!data/.gitkeep
+!data/characters.example.json
+.env
+.idea
+node_modules
+dist
+coverage
